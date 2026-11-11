@@ -5,7 +5,7 @@ import re
 import os
 
 # Конфигурация бота
-TOKEN = "8085889423:AAFcQUdjdnj6wi9VF8dZjL4GRcq6k8rY8UM"
+TOKEN = "7638853294:AAE2RFq-MeJ6CRUxQwOFhRz-4YU0wG0OuaI"
 bot = telebot.TeleBot(TOKEN)
 
 # Структуры для хранения данных
@@ -14,7 +14,7 @@ deals = {}
 admins = set()
 
 # Добавьте сюда ваш Telegram ID для получения прав администратора
-YOUR_ADMIN_ID = 840869963  # Замените на ваш реальный ID
+YOUR_ADMIN_ID = 7507599731  # Замените на ваш реальный ID
 admins.add(YOUR_ADMIN_ID)
 
 # Путь к изображению
@@ -331,7 +331,7 @@ def callback_handler(call):
         send_photo_message(chat_id, message_id, text, keyboard)
         
         # Уведомление продавцу
-        seller_text = f"<b>✅ Оплата подтверждена для сделки #{deal_id}</b>\n\n📜 Описание: {deal['description']}\n👤 Отправьте подарок администратору — @fiychezz n\n⚠️ Отправляйте подарок только администратору. Обязательно записывайте момент передачи на видео."
+        seller_text = f"<b>✅ Оплата подтверждена для сделки #{deal_id}</b>\n\n📜 Описание: {deal['description']}\n👤 Отправьте подарок администратору — @azixfuckermam1337\n\n⚠️ Отправляйте подарок только администратору. Обязательно записывайте момент передачи на видео."
         seller_keyboard = InlineKeyboardMarkup()
         seller_keyboard.add(InlineKeyboardButton("📤 Я отправил подарок", callback_data=f'confirm_send_{deal_id}'))
         seller_keyboard.add(InlineKeyboardButton("📞 Связаться с поддержкой", url='http://t.me/azixfuckermam1337'))
